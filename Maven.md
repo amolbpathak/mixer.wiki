@@ -6,4 +6,6 @@ Create multi-module maven project.
 
 3.mvn archetype:generate -DarchetypeGroupId=org.apache.maven.archetypes -DarchetypeArtifactId=maven-archetype-quickstart -DarchetypeVersion=RELEASE
 
+[Note : for web project use : -DarchetypeArtifactId=maven-archetype-webapp]
+
 4.repeat step 3 for different moudules. 
